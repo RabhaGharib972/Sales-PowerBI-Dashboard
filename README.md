@@ -89,7 +89,7 @@ The dashboard includes the following visuals:
 
 ## 🖼️ Dashboard Preview
 
-Screenshots of the dashboard are available in the `(screenshot/dashboard_overview.png)` folder for quick review.
+![dashboard_overview](screenshot/dashboard_overview.png)
 
 ---
 
@@ -122,3 +122,4 @@ Screenshots of the dashboard are available in the `(screenshot/dashboard_overvie
 ## 👩‍💻 Author
 
 - [@Rabha Gharib](https://github.com/RabhaGharib972)
+
